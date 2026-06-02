@@ -1,6 +1,6 @@
 {
   "name": "doodees-website",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "private": true,
   "scripts": {
     "dev": "python3 -m http.server 5173"
